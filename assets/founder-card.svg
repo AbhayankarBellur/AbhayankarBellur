@@ -1,0 +1,38 @@
+<svg width="800" height="160" viewBox="0 0 800 160" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="fg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0d1b2e"/>
+      <stop offset="100%" style="stop-color:#0a0f1a"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="160" rx="12" fill="url(#fg)" stroke="#21262d" stroke-width="1"/>
+  
+  <!-- 4 achievement cards -->
+  <!-- Card 1 -->
+  <rect x="20" y="20" width="176" height="120" rx="8" fill="#161b22" stroke="#21262d" stroke-width="1"/>
+  <text x="108" y="58" text-anchor="middle" font-family="'SF Mono','Fira Code',monospace" font-size="22" font-weight="700" fill="#58a6ff">9.38</text>
+  <text x="108" y="74" text-anchor="middle" font-family="'SF Pro Text','Inter',sans-serif" font-size="10" fill="#8b949e">CGPA / 10</text>
+  <text x="108" y="92" text-anchor="middle" font-family="'SF Pro Text','Inter',sans-serif" font-size="10" fill="#8b949e">VIT Vellore</text>
+  <text x="108" y="108" text-anchor="middle" font-family="'SF Mono','Fira Code',monospace" font-size="9" fill="#3fb950">★ Top Graduate</text>
+
+  <!-- Card 2 -->
+  <rect x="208" y="20" width="176" height="120" rx="8" fill="#161b22" stroke="#21262d" stroke-width="1"/>
+  <text x="296" y="58" text-anchor="middle" font-family="'SF Mono','Fira Code',monospace" font-size="22" font-weight="700" fill="#a78bfa">2</text>
+  <text x="296" y="74" text-anchor="middle" font-family="'SF Pro Text','Inter',sans-serif" font-size="10" fill="#8b949e">Patents</text>
+  <text x="296" y="92" text-anchor="middle" font-family="'SF Pro Text','Inter',sans-serif" font-size="10" fill="#8b949e">Pending</text>
+  <text x="296" y="108" text-anchor="middle" font-family="'SF Mono','Fira Code',monospace" font-size="9" fill="#a78bfa">Intuition · Rescue AI</text>
+
+  <!-- Card 3 -->
+  <rect x="396" y="20" width="176" height="120" rx="8" fill="#161b22" stroke="#21262d" stroke-width="1"/>
+  <text x="484" y="58" text-anchor="middle" font-family="'SF Mono','Fira Code',monospace" font-size="22" font-weight="700" fill="#3fb950">4</text>
+  <text x="484" y="74" text-anchor="middle" font-family="'SF Pro Text','Inter',sans-serif" font-size="10" fill="#8b949e">Mobile Apps</text>
+  <text x="484" y="92" text-anchor="middle" font-family="'SF Pro Text','Inter',sans-serif" font-size="10" fill="#8b949e">Deployed</text>
+  <text x="484" y="108" text-anchor="middle" font-family="'SF Mono','Fira Code',monospace" font-size="9" fill="#3fb950">iOS + Android</text>
+
+  <!-- Card 4 -->
+  <rect x="584" y="20" width="196" height="120" rx="8" fill="#161b22" stroke="#21262d" stroke-width="1"/>
+  <text x="682" y="58" text-anchor="middle" font-family="'SF Mono','Fira Code',monospace" font-size="22" font-weight="700" fill="#58a6ff">80+</text>
+  <text x="682" y="74" text-anchor="middle" font-family="'SF Pro Text','Inter',sans-serif" font-size="10" fill="#8b949e">AI Agents</text>
+  <text x="682" y="92" text-anchor="middle" font-family="'SF Pro Text','Inter',sans-serif" font-size="10" fill="#8b949e">Evaluated</text>
+  <text x="682" y="108" text-anchor="middle" font-family="'SF Mono','Fira Code',monospace" font-size="9" fill="#58a6ff">Workflow Research</text>
+</svg>

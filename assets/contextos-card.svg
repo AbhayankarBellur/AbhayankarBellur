@@ -1,0 +1,94 @@
+<svg width="800" height="320" viewBox="0 0 800 320" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="cg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0d1b2e"/>
+      <stop offset="100%" style="stop-color:#0a0f1a"/>
+    </linearGradient>
+    <linearGradient id="ca" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#58a6ff"/>
+      <stop offset="100%" style="stop-color:#a78bfa"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="320" rx="12" fill="url(#cg)" stroke="#21262d" stroke-width="1"/>
+  <rect x="0" y="0" width="800" height="3" rx="2" fill="url(#ca)"/>
+
+  <!-- Left: text -->
+  <text x="40" y="52" font-family="'SF Mono','Fira Code',monospace" font-size="11" fill="#58a6ff" letter-spacing="3">OPEN SOURCE · PYPI</text>
+  <text x="40" y="90" font-family="'SF Pro Text','Inter',sans-serif" font-size="28" font-weight="700" fill="#e6edf3">ContextOS</text>
+  <text x="40" y="116" font-family="'SF Pro Text','Inter',sans-serif" font-size="13" fill="#8b949e">Local-First Knowledge OS for AI Coding Agents</text>
+
+  <!-- Problem/Solution -->
+  <rect x="40" y="136" width="340" height="56" rx="6" fill="#161b22" stroke="#21262d" stroke-width="1"/>
+  <text x="56" y="158" font-family="'SF Mono','Fira Code',monospace" font-size="10" fill="#f85149">PROBLEM</text>
+  <text x="56" y="178" font-family="'SF Pro Text','Inter',sans-serif" font-size="12" fill="#8b949e">Every AI session starts from zero.</text>
+  <text x="56" y="194" font-family="'SF Pro Text','Inter',sans-serif" font-size="12" fill="#8b949e">Agents forget architecture, models, decisions.</text>
+
+  <rect x="40" y="202" width="340" height="42" rx="6" fill="#161b22" stroke="#21262d" stroke-width="1"/>
+  <text x="56" y="222" font-family="'SF Mono','Fira Code',monospace" font-size="10" fill="#3fb950">SOLUTION</text>
+  <text x="56" y="238" font-family="'SF Pro Text','Inter',sans-serif" font-size="12" fill="#8b949e">Hybrid retrieval layer. Persistent vault. Localhost API.</text>
+
+  <!-- Stats row -->
+  <g font-family="'SF Mono','Fira Code',monospace">
+    <text x="40" y="274" font-size="20" font-weight="700" fill="#58a6ff">204</text>
+    <text x="40" y="290" font-size="10" fill="#8b949e">tests passing</text>
+    <text x="120" y="274" font-size="20" font-weight="700" fill="#a78bfa">+86%</text>
+    <text x="120" y="290" font-size="10" fill="#8b949e">retrieval quality</text>
+    <text x="220" y="274" font-size="20" font-weight="700" fill="#3fb950">37ms</text>
+    <text x="220" y="290" font-size="10" fill="#8b949e">search latency</text>
+    <text x="300" y="274" font-size="20" font-weight="700" fill="#58a6ff">27</text>
+    <text x="300" y="290" font-size="10" fill="#8b949e">CLI commands</text>
+  </g>
+
+  <!-- Right: architecture diagram -->
+  <g transform="translate(430, 40)">
+    <text x="150" y="20" text-anchor="middle" font-family="'SF Mono','Fira Code',monospace" font-size="10" fill="#8b949e" letter-spacing="2">ARCHITECTURE</text>
+
+    <!-- Layer 1 -->
+    <rect x="40" y="36" width="220" height="34" rx="4" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+    <rect x="40" y="36" width="4" height="34" rx="2" fill="#58a6ff"/>
+    <text x="54" y="52" font-family="'SF Mono','Fira Code',monospace" font-size="10" fill="#58a6ff">Vault</text>
+    <text x="54" y="64" font-family="'SF Pro Text','Inter',sans-serif" font-size="10" fill="#8b949e">Markdown · PDF · DOCX · PPTX</text>
+
+    <!-- Arrow -->
+    <line x1="150" y1="70" x2="150" y2="84" stroke="#30363d" stroke-width="1.5" marker-end="url(#arr)"/>
+    <polygon points="145,82 150,90 155,82" fill="#30363d"/>
+
+    <!-- Layer 2 -->
+    <rect x="40" y="92" width="220" height="34" rx="4" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+    <rect x="40" y="92" width="4" height="34" rx="2" fill="#a78bfa"/>
+    <text x="54" y="108" font-family="'SF Mono','Fira Code',monospace" font-size="10" fill="#a78bfa">Index</text>
+    <text x="54" y="120" font-family="'SF Pro Text','Inter',sans-serif" font-size="10" fill="#8b949e">BM25 + Vector · LanceDB · Graph</text>
+
+    <polygon points="145,138" fill="#30363d"/>
+    <line x1="150" y1="126" x2="150" y2="140" stroke="#30363d" stroke-width="1.5"/>
+    <polygon points="145,138 150,146 155,138" fill="#30363d"/>
+
+    <!-- Layer 3 -->
+    <rect x="40" y="148" width="220" height="34" rx="4" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+    <rect x="40" y="148" width="4" height="34" rx="2" fill="#3fb950"/>
+    <text x="54" y="164" font-family="'SF Mono','Fira Code',monospace" font-size="10" fill="#3fb950">API</text>
+    <text x="54" y="176" font-family="'SF Pro Text','Inter',sans-serif" font-size="10" fill="#8b949e">FastAPI · 127.0.0.1 · MCP · Auth</text>
+
+    <polygon points="145,194 150,202 155,194" fill="#30363d"/>
+    <line x1="150" y1="182" x2="150" y2="196" stroke="#30363d" stroke-width="1.5"/>
+
+    <!-- Agents -->
+    <g font-family="'SF Mono','Fira Code',monospace" font-size="9" fill="#8b949e">
+      <rect x="10" y="204" width="68" height="20" rx="3" fill="#161b22" stroke="#21262d" stroke-width="1"/>
+      <text x="44" y="218" text-anchor="middle">Kiro</text>
+      <rect x="86" y="204" width="68" height="20" rx="3" fill="#161b22" stroke="#21262d" stroke-width="1"/>
+      <text x="120" y="218" text-anchor="middle">Claude Code</text>
+      <rect x="162" y="204" width="68" height="20" rx="3" fill="#161b22" stroke="#21262d" stroke-width="1"/>
+      <text x="196" y="218" text-anchor="middle">Cursor</text>
+      <line x1="44" y1="204" x2="100" y2="202" stroke="#30363d" stroke-width="0.6"/>
+      <line x1="120" y1="204" x2="150" y2="202" stroke="#30363d" stroke-width="0.6"/>
+      <line x1="196" y1="204" x2="200" y2="202" stroke="#30363d" stroke-width="0.6"/>
+    </g>
+
+    <!-- pip install -->
+    <rect x="20" y="238" width="260" height="24" rx="4" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+    <text x="35" y="254" font-family="'SF Mono','Fira Code',monospace" font-size="10" fill="#8b949e">$ </text>
+    <text x="50" y="254" font-family="'SF Mono','Fira Code',monospace" font-size="10" fill="#3fb950">pip install contextos-vault</text>
+  </g>
+</svg>
